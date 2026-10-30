@@ -41,8 +41,8 @@ var JumpPage="";
 var newestUrls = [
     'https://huangguofun.com',
 	'https://huangguotoon.com',
-	'https://f375.os06f19n.cc',
-    'https://64d25.os62f75v.cc'
+	'https://35ff.beeklaz4r.cc',
+    'https://acf17.88az36yw.cc'
 ];
 
 var otherUrls = [
